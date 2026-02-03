@@ -8,6 +8,8 @@ import (
 
 	"rate-limiter/internal/limiter"
 	"rate-limiter/internal/metrics" // Import local metrics package
+
+	"github.com/prometheus/client_golang/prometheus"
 )
 
 // RateLimitMiddleware creates a handler that enforces rate limits
